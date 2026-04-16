@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Straipsnio priskyrimas</title>
+</head>
+<body>
+  <p>Atidaromas tavo straipsnis...</p>
+  <p><a id="fallback" href="#">Spausk čia, jei neatsidarė</a></p>
+
+  <script>
+    const links = [
+      "https://www.lrt.lt/naujienos/sveikata/682/2184642/kauno-kliniku-profesore-ginasi-del-jai-mestu-kaltinimu-mobingu-tapau-neparanki",
+      "https://www.lrytas.lt/sveikata/medicinos-zinios/2022/03/30/news/kedainiuose-mediku-mobingo-tvaikas-atmosfera-beveik-kritine-gydytojos-iseina-apsiverkusios-22885536",
+      "https://www.lrytas.lt/lietuvosdiena/aktualijos/2022/11/12/news/nusizudziusios-siauliu-medikes-istorijoje-kirtis-skriaudikams-teismo-ekspertai-tare-savo-zodi-25137322",
+      "https://www.lrt.lt/naujienos/lietuvoje/2/1110936/pateke-po-mobingo-volu-kolegos-ir-brolis-atskleide-ka-paskutiniais-menesiais-kente-nusizudes-gydytojas",
+      "https://www.tv3.lt/naujiena/lietuva/zalgirio-klinika-purto-mobingo-skandalas-del-rezidentu-skundo-medikei-teko-atsisveikinti-su-pareigomis-n1288559"
+    ];
+
+    const chosen = links[Math.floor(Math.random() * links.length)];
+    document.getElementById("fallback").href = chosen;
+
+    setTimeout(() => {
+      window.location.replace(chosen);
+    }, 400);
+  </script>
+</body>
+</html>
